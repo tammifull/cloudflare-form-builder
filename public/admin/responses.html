@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>回答一覧</title>
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body class="admin">
+<div class="demo-banner" role="note"><strong>デモ</strong>：作ったフォームと回答は24時間で消えます</div>
+<header class="topbar">
+  <a class="back" id="back-link" href="/admin/">← 編集へ戻る</a>
+  <div class="topbar-actions">
+    <a id="csv-link" class="btn btn-primary" href="#" download>CSVでダウンロード</a>
+  </div>
+</header>
+<main class="wide">
+  <h1 id="resp-title">回答一覧</h1>
+  <p id="resp-count" class="muted"></p>
+  <div class="table-wrap"><table id="resp-table" class="resp-table"></table></div>
+</main>
+<script type="module" src="/js/responses.js"></script>
+</body>
+</html>

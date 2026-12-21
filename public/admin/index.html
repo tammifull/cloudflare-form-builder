@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>フォーム一覧</title>
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body class="admin">
+<div class="demo-banner" role="note"><strong>デモ</strong>：作ったフォームと回答は24時間で消えます</div>
+<header class="topbar"><span class="brand">フォームづくり</span></header>
+<main class="narrow">
+  <div class="list-head">
+    <h1>あなたのフォーム</h1>
+    <button type="button" class="btn btn-primary" id="new-form">＋ 新しいフォームを作る</button>
+  </div>
+  <ul id="form-list" class="form-list"></ul>
+  <p id="list-empty" class="muted" hidden>まだフォームがありません。「＋ 新しいフォームを作る」から始めましょう。</p>
+</main>
+<script type="module" src="/js/list.js"></script>
+</body>
+</html>

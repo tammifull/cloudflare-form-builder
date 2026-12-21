@@ -1,0 +1,10 @@
+name = "form-builder-demo"
+pages_build_output_dir = "public"
+compatibility_date = "2025-01-01"
+
+# Put the ID returned by `wrangler d1 create form-builder-demo` here (or keep this placeholder and use scripts/deploy.sh).
+# `wrangler d1 create form-builder-demo` が返した ID を入れる（または、このままにして scripts/deploy.sh を使う）
+[[d1_databases]]
+binding = "DB"
+database_name = "form-builder-demo"
+database_id = "<YOUR_D1_DATABASE_ID>"

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>フォームを編集</title>
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body class="admin">
+<div class="demo-banner" role="note"><strong>デモ</strong>：作ったフォームと回答は24時間で消えます</div>
+<header class="topbar">
+  <a class="back" href="/admin/">← 一覧へ</a>
+  <span id="save-status" class="save-status" aria-live="polite"></span>
+  <div class="topbar-actions">
+    <a id="responses-link" class="btn" href="#">回答を見る</a>
+    <button type="button" class="btn btn-primary" id="publish-btn">公開する</button>
+  </div>
+</header>
+<div id="publish-toast" class="toast" hidden>公開しました</div>
+<main class="editor" id="editor-main" hidden>
+  <section class="edit-col" aria-label="編集">
+    <div id="errors" class="errors" hidden></div>
+    <div id="publish-box" class="publish-box"></div>
+    <div class="panel">
+      <label class="field-label" for="title">フォームのタイトル</label>
+      <input id="title" class="title-input" type="text" maxlength="100" placeholder="例：イベント参加申込">
+      <label class="field-label" for="description">説明（回答者に表示されます・なくても可）</label>
+      <textarea id="description" rows="2" maxlength="1000" placeholder="例：12月のイベントの参加申込です。"></textarea>
+    </div>
+    <h2 class="section-title">質問の項目</h2>
+    <p id="empty-hint" class="muted">まだ項目がありません。下のボタンから追加してください。</p>
+    <ol id="fields" class="fields"></ol>
+    <div class="add-wrap">
+      <button type="button" id="add-btn" class="btn btn-add">＋ 項目を追加</button>
+      <div id="add-menu" class="add-menu" hidden></div>
+    </div>
+  </section>
+  <section class="preview-col" aria-label="プレビュー">
+    <p class="preview-label">プレビュー（回答者にはこう見えます）</p>
+    <div id="preview" class="form-card"></div>
+  </section>
+</main>
+<script type="module" src="/js/editor.js"></script>
+</body>
+</html>
